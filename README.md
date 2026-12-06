@@ -36,7 +36,7 @@ Pastikan komputer Anda telah menginstal perangkat lunak berikut:
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/s160425181-arch/niagashop.git niagashop
+   git clone https://github.com/projectringga-create/niagashop.git niagashop
    cd niagashop
    ```
 
